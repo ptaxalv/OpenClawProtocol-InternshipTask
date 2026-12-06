@@ -1,0 +1,6 @@
+streamlit==1.68.0
+ollama==0.6.5
+chromadb==1.5.9
+ddgs==9.16.1
+pydantic==2.14.4
+pandas==3.1.2
